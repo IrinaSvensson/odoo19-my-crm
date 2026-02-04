@@ -1,0 +1,4 @@
+# /usr/share/odoo-irina/my_crm/security/ir.model.access.csv
+
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_my_crm_lead_user,access_my_crm_lead_user,model_my_crm_lead,base.group_user,1,1,1,1
